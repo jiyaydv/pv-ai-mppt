@@ -1,0 +1,17 @@
+pvlib>=0.10.4
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+plotly>=5.22
+matplotlib>=3.7
+scikit-learn>=1.3
+# TensorFlow is optional; comment out if not needed or use CPU-only
+tensorflow-cpu>=2.13; platform_system == "Windows"
+# RL stack
+stable-baselines3>=2.3.2
+# Gymnasium is the modern fork
+gymnasium>=0.29
+# UI
+streamlit>=1.37
+# Utilities
+pyyaml>=6.0.1
